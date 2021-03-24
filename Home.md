@@ -67,3 +67,8 @@ We use a combination of Pivotal Tracker, Whatsapp, and Zoom.
 
 During our weekly Zoom meeting, we spend time on Pivotal Tracker assigning stories to individuals. This allows our schedules to be a bit flexible, while also encouraging us to take different roles in different sprints. Our Pivotal Tracker can be found [here](https://www.pivotaltracker.com/n/projects/2491532).
 
+### Iteration Planning
+
+Iteration Planning can be found in the following link :
+[https://github.com/jay-ml/cu-feedback/wiki/Iteration-Planning](https://github.com/jay-ml/cu-feedback/wiki/Iteration-Planning)
+

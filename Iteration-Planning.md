@@ -1,6 +1,7 @@
 # Velocity
 
-Our projected velocity/iteration (1 week) is 7 points. This is based on the stories we have entered into Pivotal Tracker. This should allow us to complete our MVP by April 25th, with some room for additional stories.
+The project was started on Week 5 of CSCI 5828: Spring 2021 Semester.
+The projection is based on the stories we have entered into the Pivotal Tracker. This should allow us to complete our MVP by April 25th, with some room for additional stories.
 
 Week 1: Projected: 5 points , Actual Completed: 7 points
 

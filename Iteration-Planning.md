@@ -12,5 +12,7 @@ Week 3: Projected: 7 points , Actual Completed: 7 points
 Week 4-5: Projected: 11 points , Actual Completed: 9 points
  - [Week 4-5 Burndown](https://www.pivotaltracker.com/reports/v2/projects/2491532/releases/177656937)
 
+Week 6-7: Projected: 11 points , Actual Completed: 
+
 
 

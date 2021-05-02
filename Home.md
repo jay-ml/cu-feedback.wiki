@@ -75,3 +75,6 @@ Iteration Planning can be found in the following link :
 
 ### Final Project Presentation
 Project Presentation slides can be found [here](https://github.com/jay-ml/cu-feedback/blob/master/FOS%20Presentation%20-%20Team%20Colorado%20Buffaloes%20-%20Final.pptx)
+
+### Demo of our project
+You can find our project demo [here](https://github.com/jay-ml/cu-feedback/blob/master/Demo%20of%20our%20project.mp4)

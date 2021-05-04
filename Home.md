@@ -13,11 +13,11 @@
 |Rubric Requirement|Location|
 |:---|:---|
 |Web application|-|
-|Data collection|-|
-|Batch worker|-|
+|Data collection|DataPersistence/<multiple files>|
+|Batch worker|DataPersistence/Survey.py|
 |Data analyzer|-|
 |Unit tests|-|
-|Data persistence|-|
+|Data persistence|DataPersistence/db.py|
 |Rest collaboration internal or API endpoint|-|
 |Product environment|-|
 |Integration tests|-|
@@ -25,7 +25,7 @@
 |Continuous integration|-|
 |Production monitoring|-|
 |Acceptance tests|-|
-|Event collaboration messaging|-|
+|Event collaboration messaging|DataPersistence/db.py AND DataAnalysis/data_analysis.py|
 |Continuous delivery|-|
 
 # Project Motivation

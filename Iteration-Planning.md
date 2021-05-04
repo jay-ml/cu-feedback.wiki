@@ -16,7 +16,7 @@ Week 4-5: Projected: 11 points , Actual Completed: 9 points
 Week 6-7: Projected: 11 points , Actual Completed: 11 points
 - [Week 6-7 Burndown](https://www.pivotaltracker.com/reports/v2/projects/2491532/releases/177828833)
 
-Week 8-9: Projected: 15 points , Actual Completed: 21 points
+Week 8-9: Projected: 21 points , Actual Completed: 33 points
 - [Week 8-9 Burndown](https://www.pivotaltracker.com/reports/v2/projects/2491532/releases/178026116)
 
 

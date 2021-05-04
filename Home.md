@@ -10,6 +10,24 @@
 |Shruthi Sridharan|
 |Veena Prasad|
 
+|Rubric Requirement|Location|
+|:---|:---|
+|Web application|-|
+|Data collection|-|
+|Batch worker|-|
+|Data analyzer|-|
+|Unit tests|-|
+|Data persistence|-|
+|Rest collaboration internal or API endpoint|-|
+|Product environment|-|
+|Integration tests|-|
+|Using mock objects or any test doubles|-|
+|Continuous integration|-|
+|Production monitoring|-|
+|Acceptance tests|-|
+|Event collaboration messaging|-|
+|Continuous delivery|-|
+
 # Project Motivation
 
 It is a well-documented fact that to improve at a skill, you need constant feedback. When learning to cook, you have others taste it and be honest. When learning an instrument, you record yourself to see how you sound. The same is true for teaching, although getting consistent feedback is a tall order. 

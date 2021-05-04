@@ -52,7 +52,7 @@ By seeing these results at regular intervals throughout the semester, our depart
 |Data analyzer|DataAnalysis/<multiple files>|
 |Unit tests|templates/index.test.js/ <br /> DataAnalysis/test_data_analysis.py [line 11] |
 |Data persistence|DataPersistence/db.py|
-|Rest collaboration internal or API endpoint|http://cu-feedback.herokuapp.com/kibana <br /> http://cu-feedback.herokuapp.com/|
+|Rest collaboration internal or API endpoint|app.py <br /> http://cu-feedback.herokuapp.com/kibana <br /> http://cu-feedback.herokuapp.com/|
 |Product environment|https://github.com/jay-ml/cu-feedback/blob/master/Cu-feedback%20production%20environment.png|
 |Integration tests|DataAnalysis/test_data_analysis.py [line 50]|
 |Using mock objects or any test doubles|DataAnalysis/test_data_analysis.py [line 30]|
@@ -60,7 +60,7 @@ By seeing these results at regular intervals throughout the semester, our depart
 |Production monitoring|Heroku metrics|
 |Acceptance tests|DataAnalysis/test_data_analysis.py [line 17]|
 |Event collaboration messaging|DataPersistence/MessageProducer.py <br /> MessageConsumer.py|
-|Continuous delivery|https://github.com/jay-ml/cu-feedback/actions|
+|Continuous delivery|https://github.com/jay-ml/cu-feedback/blob/master/Cu-feedback%20production%20environment.png <br /> https://github.com/jay-ml/cu-feedback/actions|
 
 ### Deployment Process
 

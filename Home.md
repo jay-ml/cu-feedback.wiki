@@ -44,6 +44,26 @@ By seeing these results at regular intervals throughout the semester, our depart
 |Monitoring|Heroku|
 |Continuous Delivery|Heroku|
 
+|Rubric Requirement|Location|
+|:---|:---|
+|Web application|http://cu-feedback.herokuapp.com/  <br /> templates/ <br /> static/|
+|Data collection|DataPersistence/<multiple files>|
+|Batch worker|DataPersistence/Survey.py|
+|Data analyzer|DataAnalysis/<multiple files>|
+|Unit tests|templates/index.test.js/ <br /> DataAnalysis/test_data_analysis.py [line 11] |
+|Data persistence|DataPersistence/db.py|
+|Rest collaboration internal or API endpoint|http://cu-feedback.herokuapp.com/kibana <br /> http://cu-feedback.herokuapp.com/|
+|Product environment|https://github.com/jay-ml/cu-feedback/blob/master/Cu-feedback%20production%20environment.png|
+|Integration tests|DataAnalysis/test_data_analysis.py [line 50]|
+|Using mock objects or any test doubles|DataAnalysis/test_data_analysis.py [line 30]|
+|Continuous integration|https://github.com/jay-ml/cu-feedback/actions|
+|Production monitoring|Heroku metrics|
+|Acceptance tests|DataAnalysis/test_data_analysis.py [line 17]|
+|Event collaboration messaging|DataPersistence/MessageProducer.py <br /> MessageConsumer.py|
+|Continuous delivery|https://github.com/jay-ml/cu-feedback/actions|
+
+### Deployment Process
+
 ### Deployment Process
 
 The web application is written in Python using `flask` and deployed on Heroku.

@@ -9,8 +9,11 @@ Follow the steps to run the tests:
 
 The tests provide adequate code coverage. The test suite and test cases have been created to test the rendering of a heading element, title, google sign-in wrapper, login components of the Cu-Feedback homepage. The project currently contains 4 tests at the end of the iteration where all the tests pass. 
 
-#### Back-end Unit-Testing for DataAnalysis:
+#### Back-end Unit-Testing for Data Analysis:
 The tests are presents in DataAnalysis/test_data_analysis.py [Line 11]. This test checks the compute_sentiment() function.
+
+#### Back-end Unit-Testing for Data Persistence:
+This test checks the database connection. It is present in DataPersistence/test_db.py
 
 ## Integration-Test
 The tests are presents in DataAnalysis/test_data_analysis.py [Line 50]. This checks whether read_data and populate_dictionary modules are integrated correctly.
